@@ -101,12 +101,12 @@ The first version is rarely the best version.
 
 ## Connect
 
-**GitHub:**<br> [CEO](https://github.com/aceyash-dev)<br>
-[CCO](https://github.com/acetheticsx)<br>
+**GitHub:**<br> [Yash Gupta (Ace Yash), Founder & CEO](https://github.com/aceyash-dev)<br>
+[Swastik Gupta (acetheticsx), CCO](https://github.com/acetheticsx)<br>
 
 **Instagram:**<br>
 [Official Handle](https://instagram.com/tab.gl)<br>
-[CEO](https://instagram.com/archives.of.yash)<br>
+[Yash Gupta (Ace Yash), CEO](https://instagram.com/archives.of.yash)<br>
 
 ---
 
